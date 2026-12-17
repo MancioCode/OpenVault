@@ -11,6 +11,27 @@ Feel free to open an issue or submit a pull request.
 **Thank you for taking the time to explore this project and help make it better!**
 
 
+## About Vault
+
+Vault is a **fully local, offline-first, cross-platform and open-source password manager** designed to keep your credentials under your control.
+Your passwords stay stored locally in your encrypted vault. No cloud synchronization, no remote servers, and no third-party services are required. Your sensitive data remains offline and under your control.
+
+### Portable by Design
+
+One of the recommended ways to use Vault is to store your encrypted vault and its associated files on a USB flash drive.
+This allows you to carry your password vault with you and access your credentials from different devices, wherever you go, including compatible mobile devices.
+
+### Your Data, Your Control
+
+- **100% Local:** Your credentials are stored locally, not on external servers.
+- **Offline:** No internet connection is required for normal operation.
+- **Cross-platform:** Designed to work across different operating systems.
+- **Open Source:** The source code is publicly available for inspection, feedback, and contributions.
+- **Portable:** Keep your encrypted vault on a USB drive and take it with you.
+
+**Your passwords belong to you. Your data stays under your control.**
+
+
 # passmgr — local terminal-based password manager
 
 Python ≥ 3.12 · Windows, Linux, macOS, Android (Termux) · dependencies: `cryptography`, `argon2-cffi`.
