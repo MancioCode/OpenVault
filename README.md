@@ -1,3 +1,16 @@
+## Feedback, Suggestions & Contributions
+
+**This project is still a work in progress and should be considered experimental.**
+
+I'm sharing it openly because I believe that feedback, constructive criticism, and fresh ideas are essential to making a project better.
+There may still be bugs, security issues, design flaws, or areas that need improvement. If you come across any problems, please don't hesitate to report them.
+Suggestions, new ideas, feature requests, code improvements, and alternative approaches are all very welcome.
+Whether it's a bug report, a security concern, a small improvement, or a completely new idea, every contribution is appreciated.
+Feel free to open an issue or submit a pull request.
+
+**Thank you for taking the time to explore this project and help make it better!**
+
+
 # passmgr — local terminal-based password manager
 
 Python ≥ 3.12 · Windows, Linux, macOS, Android (Termux) · dependencies: `cryptography`, `argon2-cffi`.
